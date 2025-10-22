@@ -1,0 +1,62 @@
+
+@import url(../estilos/nav.css); 
+@import url(../estilos/hero.css); 
+@import url(../estilos/nosotros.css);
+@import url(../estilos/beneficios.css); 
+@import url(../estilos/frase.css);   
+@import url(../estilos/contact.css);
+@import url(../estilos/footer.css);     
+
+:root {
+    /* Colors */
+    --cogosa-blue: #080838;
+    --cogosa-orange2: #ff8400;
+    --cogosa-grey:#595959;
+    --body-fonts:font-family: 'Lato', sans-serif;
+
+  }
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif; 
+}
+
+body{
+ 
+    font-size: 62.5%;
+    font-family: 'Lato', sans-serif;    
+}
+/* 
+.content{width:90%;max-width:1080px;margin:0 auto} */
+
+.mb-section{
+    margin-bottom: 100px;
+}
+
+.mb-items{
+    margin-bottom: 50px;
+}
+
+.center{
+    width: 98%;
+    margin: 0 auto;
+}
+
+  
+
+.modify-img{
+    width: 100%;
+    -webkit-transition: 0.4s ease;
+    transition: 0.4s ease;
+}
+
+.modify-img:hover{
+  
+        -webkit-transform: scale(1.08);
+        transform: scale(1.08);
+   
+}
+

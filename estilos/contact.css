@@ -1,0 +1,111 @@
+.title-contact{
+    max-width: 100%;
+    width: 700px;
+    margin: 0 auto;
+}
+
+.title-contact h2{
+    margin-bottom:30px;
+    font-size:1.5rem ;
+    font-weight: 800;
+    line-height: 2.6rem;
+    color: var(--cogosa-blue);
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: -45px;
+}
+
+.title-contact h4{
+    font-size: 1.3rem;
+    line-height: 1.8rem;
+    font-weight: 800;
+    color: var(--cogosa-blue);
+    text-align: center;
+    margin-bottom:30px;
+  
+}
+
+
+.form-contact .input-modify{
+    border: 1px solid #f7931a;
+    padding: 3px 15px;
+    text-align: justify;
+    background-color: transparent;
+ 
+}
+.form-contact .input-modify::placeholder{
+    color:#757575;
+    font-weight: 400;
+    font-size: 0.9rem;
+}
+.form-contact .input-modify-textarea{
+    height: 300px;
+    border: 1px solid #f7931a;
+    background-color: transparent;
+    font-size: 1rem;
+}
+
+.btn{
+    background-color: var(--cogosa-blue)!important;
+    border: none!important;
+}
+
+.btn:hover{
+    background-color: var(--cogosa-orange2)!important;
+    border: none!important;
+}
+
+
+/* .form-contact .btn-modify{
+    border: 1px solid #f7931a;;
+    background-color: transparent;
+    color:black;
+    font-size: 13px;
+    font-weight: 500;
+    
+} */
+
+
+.form-control{
+    font-size: 1rem !important;
+}
+
+input:focus, select:focus, select, input.form-control:focus{
+    outline:none !important;
+    outline-width: 0 !important;
+    box-shadow: none;
+    -moz-box-shadow: none;
+    -webkit-box-shadow: none;
+    border: 1px solid #f7931a;
+  
+}
+
+
+textarea.form-control:focus{
+    outline:none !important;
+    outline-width: 0 !important;
+    box-shadow: none;
+    -moz-box-shadow: none;
+    -webkit-box-shadow: none;
+    border:2px solid #f7931a;;
+}
+
+
+
+
+@media screen and (max-width:767px){
+    .form-contact{
+        width: 90%;
+        margin: 0 auto;
+    }
+
+}
+
+@media screen and (max-width:480px){
+   #contact h2{
+    font-size: 1.3rem;
+   }   
+   #contact p{
+    font-size: 1.1rem;
+   }   
+}

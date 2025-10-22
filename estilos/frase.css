@@ -1,0 +1,64 @@
+
+
+.content-frase{
+   padding: 70px;
+}
+
+.items-frase{
+   max-width: 100%;
+   width: 500px;
+   text-align: center;
+   margin: 0 auto;
+}
+.items-frase h2{
+    color: var(--cogosa-orange2);
+    font-size: 1.5rem;
+    padding-bottom: 10px;
+    font-weight: 500;
+ 
+}
+
+.items-frase img{
+    max-width: 100%;
+    width: 30px;
+    padding-bottom: 30px;
+}
+
+.autor{
+    color: var(--cogosa-orange2);
+    font-size: 1.1rem;
+    text-align: right;
+    margin-right: 30px;
+    padding-bottom: 30px;
+    font-weight: 600;
+
+}
+
+@media screen and (max-width: 768px){
+    .content-frase{
+        width: 85%;
+        margin: 0 auto;
+     
+    }
+}
+
+@media screen and (max-width: 320px){
+    .content-frase{
+        width: 85%;
+        margin: 0 auto;
+        padding: 32px;
+    }
+
+    .items-frase h2{
+
+        font-size: 1.1rem;
+     
+    }
+
+    .autor{
+     
+        font-size: 1rem;
+      
+    
+    }
+}
